@@ -1,7 +1,7 @@
 ---
 include:
-  - board: eyelash_sofle_dongle
-    shield: nice_view
+  - board: nice_view
+    shield: eyelash_sofle_dongle
     snippet: studio-rpc-usb-uart
     cmake-args: -DCONFIG_ZMK_STUDIO=y -DCONFIG_ZMK_STUDIO_LOCKING=n
  # - board: eyelash_sofle_left
