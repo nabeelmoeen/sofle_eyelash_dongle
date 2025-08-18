@@ -2,7 +2,10 @@
 # Copyright (c) 2024 The ZMK Contributors
 # SPDX-License-Identifier: MIT
 #
-
+config BOARD_EYELASH_SOFLE_DONGLE
+    bool "eyelash_sofle_dongle"
+    depends on SOC_NRF52840_QIAA
+    
 config BOARD_EYELASH_SOFLE_LEFT
     bool "eyelash_sofle left"
     depends on SOC_NRF52840_QIAA
