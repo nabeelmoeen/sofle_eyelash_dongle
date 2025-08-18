@@ -1,4 +1,6 @@
 #include <dt-bindings/zmk/matrix_transform.h>
+#include <physical_layouts.dtsi>
+
 
 / {
     chosen {
@@ -25,8 +27,7 @@
         rows = <0>;
         events = <0>;
     };
-
-{
+    
     eyelash_sofle_layout: eyelash_sofle_layout {
         compatible = "zmk,physical-layout";
         display-name = "Layout";
